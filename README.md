@@ -8,3 +8,4 @@ Patch **your** copy of Digimon World 2003 with
 
 ## How it works
 NOP-s the JAL instruction on 800167dc of the FIELDSTG overlay
+NOP-s the JAL instruction on 800167f4 of the FIELDSTG overlay
